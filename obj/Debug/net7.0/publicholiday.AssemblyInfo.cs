@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("publicholiday")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ab81cc6a0b877295d9840072d2c9a2e7fc1237f1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+99e4aa731a829f1241ab958c34ee57756ea0cb0b")]
 [assembly: System.Reflection.AssemblyProductAttribute("publicholiday")]
 [assembly: System.Reflection.AssemblyTitleAttribute("publicholiday")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
